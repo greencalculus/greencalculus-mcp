@@ -3,7 +3,7 @@
 [![CI](https://github.com/greencalculus/greencalculus-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/greencalculus/greencalculus-mcp/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/greencalculus-mcp?label=npm&color=04BF62)](https://www.npmjs.com/package/greencalculus-mcp)
 [![MCP registry](https://img.shields.io/badge/MCP%20registry-com.greencalculus%2Fapi-04BF62)](https://registry.modelcontextprotocol.io)
-[![tools](https://img.shields.io/badge/tools-12-04BF62)](#tools)
+[![tools](https://img.shields.io/badge/tools-14-04BF62)](#tools)
 [![free tier](https://img.shields.io/badge/free%20tier-no%20card-04BF62)](https://greencalculus.com/developers/)
 [![licence](https://img.shields.io/badge/licence-MIT-blue)](./LICENSE)
 
@@ -72,6 +72,8 @@ Get a free key at **https://greencalculus.com/developers** — no card. Discover
 | `calculate_freight` | Freight by mode, distance and load |
 | `calculate_spend` | Spend-based EEIO |
 | `calculate_business_travel` | Business travel across modes |
+| `calculate_cii` | A ship's IMO Carbon Intensity Indicator and A–E rating, 2023–2030, every IMO parameter cited |
+| `calculate_eu_ets` | EU allowances a ship's company surrenders for a reporting year, 2024–2030, from fuel by voyage type, every rule cited |
 
 ## Configuration
 
