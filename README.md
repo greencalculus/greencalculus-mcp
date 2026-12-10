@@ -74,6 +74,7 @@ Get a free key at **https://greencalculus.com/developers** — no card. Discover
 | `calculate_business_travel` | Business travel across modes |
 | `calculate_cii` | A ship's IMO Carbon Intensity Indicator and A–E rating, 2023–2030, every IMO parameter cited |
 | `calculate_eu_ets` | EU allowances a ship's company surrenders for a reporting year, 2024–2030, from fuel by voyage type, every rule cited |
+| `calculate_fueleu` | A ship's FuelEU Maritime intensity, compliance balance and penalty for a reporting year, 2025–2050, with banking, borrowing and pools, every rule cited |
 
 ## Configuration
 
